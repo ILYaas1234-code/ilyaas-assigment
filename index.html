@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boggaaga — Home / About / Chapters / Assignment</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="brand">Boggayga</div>
+        <div class="small">— Web aan isku dayy</div>
+      </div>
+      <nav id="navbar">
+        <button class="nav-btn active" data-target="home">Home</button>
+        <button class="nav-btn" data-target="about">About</button>
+        <button class="nav-btn" data-target="chapters">Chapters</button>
+        <button class="nav-btn" data-target="assignment">Assignment</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="card">
+      <h1>Home</h1>
+      <p class="small">Ku soo dhawoow boggayga. Isticmaal navigation-ka kore si aad u tagto About, Chapters, ama Assignment.</p>
+      <div style="margin-top:12px" class="row">
+        <button class="btn primary" onclick="showSection('assignment')">Go to Assignment</button>
+        <button class="btn ghost" onclick="showSection('chapters')">See Chapters</button>
+      </div>
+    </section>
+
+    <section id="about" class="card" style="display:none">
+      <h2>About me</h2>
+      <div style="display:flex;gap:20px;align-items:start;flex-wrap:wrap;">
+        <img src="ilyaas.jpg" alt="Ilyaas" style="width:200px;height:200px;object-fit:cover;border-radius:12px;border:3px solid #2b6cb0;">
+        <div style="flex:1;">
+          <p style="font-size:16px;line-height:1.8;margin-bottom:12px;">
+            <strong style="color:#2196f3;">🌟 Waad salaamanthy!</strong><br>
+            Magacaygu waa <strong style="color:#1976d2;">Ilyaas Ibrahim yusuf</strong>. Waxaan ahay arday JavaScript iyo web development. 
+            Waxaan jeclahay inaan wax barto oo aan fahmo sida koodhku u shaqeyo.
+          </p>
+          <p style="font-size:15px;line-height:1.8;margin-bottom:12px;">
+            <strong style="color:#1976d2;"> fahanka madada?</strong><br>
+            Waxaan baranayaa JavaScript, HTML, iyo CSS. Boggan wuxu u yahay tusaale fiican oo muujinaya sida aad u kala qaybiso koodhka kaasiyadaha (chapters), 
+            sida loo sameeyo "Run Chapter" buttons, iyo sida loo fuliyo JavaScript koodh read-only ah laguna soo bandhigo output bogga dhexdiisa.
+          </p>
+          <p style="font-size:14px;line-height:1.6;color:#555;">
+            <strong style="color:#ff6600;"> Waxaan bartay:</strong> Variables, Functions, Loops, Objects, Prompts, Alerts, Console.log, iyo document.write!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapters" class="card" style="display:none">
+      <div style="display:flex;gap:20px;align-items:start;margin-bottom:16px;flex-wrap:wrap;">
+        <img src="ilyaas.jpg" alt="Ilyaas" style="width:100px;height:100px;object-fit:cover;border-radius:12px;border:3px solid #ff9800;box-shadow:0 2px 8px rgba(255,152,0,0.2);">
+        <div style="flex:1;">
+          <h2 style="margin:0 0 8px;">Chapters (4)</h2>
+          <p class="small">Hoos waxaad ka arki doontaa cutubyada — mid walba waxa uu ka kooban yahay.</p>
+        </div>
+      </div>
+
+      <details open>
+        <summary>Chapter 1 — Qeybaha 1–8</summary>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+          <div class="small">Click "Run Chapter" to execute this code</div>
+          <button class="btn primary" onclick="runChapter(1)" style="font-size:13px;padding:6px 12px;">Run Chapter</button>
+        </div>
+        <pre class="code" id="ch1" style="max-height:600px;font-size:14px;"></pre>
+        <div style="margin-top:8px">
+          <strong>Output here:</strong>
+          <div id="output1" class="output" style="margin-top:4px"></div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Chapter 2 — Qeybaha 9–15</summary>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+          <div class="small">Click "Run Chapter" to execute this code</div>
+          <button class="btn primary" onclick="runChapter(2)" style="font-size:13px;padding:6px 12px;">Run Chapter</button>
+        </div>
+        <pre class="code" id="ch2" style="max-height:600px;font-size:14px;"></pre>
+        <div style="margin-top:8px">
+          <strong>Output here:</strong>
+          <div id="output2" class="output" style="margin-top:4px"></div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Chapter 3 — Qeybaha 16–20</summary>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+          <div class="small">Click "Run Chapter" to execute this code</div>
+          <button class="btn primary" onclick="runChapter(3)" style="font-size:13px;padding:6px 12px;">Run Chapter</button>
+        </div>
+        <pre class="code" id="ch3" style="max-height:600px;font-size:14px;"></pre>
+        <div style="margin-top:8px">
+          <strong>Output here:</strong>
+          <div id="output3" class="output" style="margin-top:4px"></div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Chapter 4 — Qeybaha 21–32</summary>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+          <div class="small">Click "Run Chapter" to execute this code</div>
+          <button class="btn primary" onclick="runChapter(4)" style="font-size:13px;padding:6px 12px;">Run Chapter</button>
+        </div>
+        <pre class="code" id="ch4" style="max-height:600px;font-size:14px;"></pre>
+        <div style="margin-top:8px">
+          <strong>Output here:</strong>
+          <div id="output4" class="output" style="margin-top:4px"></div>
+        </div>
+      </details>
+    </section>
+
+    <section id="assignment" class="card" style="display:none">
+      <div style="display:flex;gap:20px;align-items:start;margin-bottom:16px;flex-wrap:wrap;">
+        <img src="ilyaas.jpg" alt="Ilyaas" style="width:100px;height:100px;object-fit:cover;border-radius:12px;border:3px solid #9c27b0;box-shadow:0 2px 8px rgba(156,39,176,0.2);">
+        <div style="flex:1;">
+          <h2 style="margin:0 0 8px;">Assignment — Full Code (Read-only)</h2>
+          <div class="small">Koodhku waa read-only; guji <strong>Run Code</strong> si aad u fuliso oo output-ka gudaha bogga u aragto.</div>
+        </div>
+      </div>
+      
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div style="flex:1;">
+        </div>
+        <div class="top-actions">
+          <button class="btn primary" id="runBtn">Run Code</button>
+          <button class="btn success" onclick="document.getElementById('loginDemo').style.display='block';">Test Login Page</button>
+          <button class="btn" id="clearBtn">Clear Output</button>
+          <button class="btn" id="copyBtn">Copy Code</button>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <textarea id="fullCode" class="readonly" readonly style="height:500px;"></textarea>
+      </div>
+
+      <h3 style="margin-top:12px">Output here</h3>
+      <div id="output" class="output"></div>
+
+      <div style="margin-top:8px" class="small">Haddii koodhku isticmaalo <code>alert()</code> ama <code>prompt()</code>, browser-ka ayaa muujin doona modal-ka caadiga ah; dhammaan console.log, document.write iyo alert waa la qabsan doonaa oo lagu soo bandhigi doonaa qaybta Output.</div>
+    </section>
+
+    <div id="loginDemo" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:#f0f0f0;z-index:9999;padding:40px;overflow:auto;">
+      <div style="max-width:400px;margin:0 auto;background:white;padding:40px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+        <h2 style="margin:0 0 30px;color:#1976d2;">Login box Page</h2>
+        
+        <div id="introPage">
+          <p style="margin-bottom:20px;">Ku soo dhawoow Login pagyga macalimad. Guji button-ka hoose si aad u galiso xogta.</p>
+          <button onclick="showLogin()" class="btn primary" style="width:100%;padding:12px;font-size:16px;">Show Login</button>
+        </div>
+        
+        <div id="loginBox" class="hidden" style="display:none;">
+          <div style="margin-bottom:20px;">
+            <label style="display:block;margin-bottom:8px;font-weight:bold;">Username:</label>
+            <input type="text" id="username" style="width:100%;padding:10px;border:2px solid #ddd;border-radius:6px;font-size:14px;">
+          </div>
+          <div style="margin-bottom:20px;">
+            <label style="display:block;margin-bottom:8px;font-weight:bold;">Password:</label>
+            <input type="password" id="password" style="width:100%;padding:10px;border:2px solid #ddd;border-radius:6px;font-size:14px;">
+          </div>
+          <div id="message" style="margin-bottom:20px;color:#d32f2f;min-height:20px;"></div>
+          <button onclick="login()" class="btn primary" style="width:100%;padding:12px;font-size:16px;">Login</button>
+        </div>
+        
+        <div id="profilePage" class="hidden" style="display:none;">
+          <div style="text-align:center;">
+            <div style="font-size:48px;margin-bottom:20px;">✓</div>
+            <h3 style="color:#1976d2;margin-bottom:20px;">Login Successful!</h3>
+            <p style="margin-bottom:20px;">Waad soo gashay welcome!</p>
+            <button onclick="logout()" class="btn primary" style="width:100%;padding:12px;font-size:16px;">Logout</button>
+          </div>
+        </div>
+        
+        <button onclick="document.getElementById('loginDemo').style.display='none';location.reload();" class="btn" style="width:100%;padding:10px;font-size:14px;margin-top:20px;background:#f0f0f0;">Close PAGE</button>
+      </div>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Ilyaas — bogggayga isku dayga ah
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
